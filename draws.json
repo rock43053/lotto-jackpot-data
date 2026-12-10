@@ -1,10 +1,12 @@
 {
   "powerball": {
-    "drawDate": "2026-12-07",
-    "jackpot": 113000000,
-    "status": "notWon",
-    "states": [],
-    "nextJackpot": 126000000
+    "drawDate": "2026-12-09",
+    "jackpot": 128000000,
+    "status": "won",
+    "states": [
+      "OR"
+    ],
+    "nextJackpot": 20000000
   },
   "megaMillions": {
     "drawDate": "2026-12-08",
@@ -15,5 +17,5 @@
     ],
     "nextJackpot": 50000000
   },
-  "lastUpdated": "2026-12-09T05:18:44.050Z"
+  "lastUpdated": "2026-12-10T19:52:59.801Z"
 }
