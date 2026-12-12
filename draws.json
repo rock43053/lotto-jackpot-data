@@ -9,13 +9,11 @@
     "nextJackpot": 20000000
   },
   "megaMillions": {
-    "drawDate": "2026-12-08",
-    "jackpot": 781000000,
-    "status": "won",
-    "states": [
-      "IL"
-    ],
-    "nextJackpot": 50000000
+    "drawDate": "2026-12-11",
+    "jackpot": 50000000,
+    "status": "notWon",
+    "states": [],
+    "nextJackpot": 60000000
   },
-  "lastUpdated": "2026-12-10T19:52:59.801Z"
+  "lastUpdated": "2026-12-12T10:47:56.087Z"
 }
