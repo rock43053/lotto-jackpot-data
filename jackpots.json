@@ -1,11 +1,11 @@
 {
   "powerball": {
-    "annuity": 20000000,
-    "cash": 8600000
+    "annuity": 29000000,
+    "cash": 12400000
   },
   "megaMillions": {
     "annuity": 60000000,
     "cash": 25400000
   },
-  "lastUpdated": "2026-12-12T19:50:07.425Z"
+  "lastUpdated": "2026-12-13T08:55:17.114Z"
 }
